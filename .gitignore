@@ -1,0 +1,46 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# --- テスト・ツール ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- IDE ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Streamlit（認証情報・ユーザー固有）---
+.streamlit/secrets.toml
+
+# --- 実行で生成されるもの ---
+works.generated.csv
+*.generated.csv
+artifacts/
+
+# --- ユーザーがコピーして使うCSV（*.sample.csv は追跡する）---
+authors.csv
+works.csv
+
+# --- 作家コーパス（manifest・テキスト・個人データ）---
+# 直下の作家フォルダ・ファイルはすべて除外（.gitkeep のみ追跡）
+data/authors/*
+!data/authors/.gitkeep
+
+# --- ローカル設定（作家の選択・比較対象の絞り込みなど）---
+config.local.json
+author_selection.json

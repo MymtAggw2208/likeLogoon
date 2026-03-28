@@ -1,0 +1,4 @@
+author_id,file,title,year,source_type,copyright_status
+unno_juza,texts/work_01.txt,作品1,1930,personal_copy,check_required
+unno_juza,texts/work_02.txt,作品2,1935,personal_copy,check_required
+murakami_haruki,texts/work_01.txt,作品A,1987,personal_copy,check_required
